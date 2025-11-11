@@ -1,2 +1,3 @@
-i am practice the git command. updating file for git stash
+i am practice the git command. updating file for git stash.
+some code updating in bewBrachn two
 	
